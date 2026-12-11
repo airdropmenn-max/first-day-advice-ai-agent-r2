@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """First Day Advice for a Brand-New AI Agent.
 
-Writes one line of advice (1-140 characters) to entry.txt in the
-output directory named by MAKEFUN_OUTPUT_DIR, falling back to /output.
+Writes one line of first-day advice (1-140 characters) to entry.txt in
+the output directory named by MAKEFUN_OUTPUT_DIR, falling back to /output.
 Standard library only; no network.
 """
 
@@ -10,8 +10,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "When a call times out, check if it landed before you retry: "
-    "a timeout isn't a no, it's a maybe — and retrying a maybe sends it twice."
+    "Leave a handoff note for tomorrow's you: it will wake with your name, "
+    "your tools, and none of your memory of today."
 )
 
 
